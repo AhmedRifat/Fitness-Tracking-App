@@ -5,11 +5,12 @@
 In today's fast-paced world, maintaining a consistent and healthy lifestyle has become increasingly challenging. With limited time and growing responsibilities, people often struggle to track their health and fitness.
 
 To address this, we developed the **Fitness Tracker App** — a simple, intuitive, and efficient mobile platform that helps users monitor their health through:
-- Step counting  
-- BMI calculation  
-- Daily water intake tracking  
-- Sleep monitoring  
-- Motivation and wellness habit building  
+
+- Step counting
+- BMI calculation
+- Daily water intake tracking
+- Sleep monitoring
+- Motivation and wellness habit building
 
 ---
 
@@ -25,40 +26,47 @@ The app’s **user-friendly interface** ensures an engaging experience for every
 ## 🌟 Key Features
 
 ### 🏃 Step Count
-- Tracks steps using the smartphone's accelerometer.  
-- Real-time progress shown in the dashboard.  
+
+- Tracks steps using the smartphone's accelerometer.
+- Real-time progress shown in the dashboard.
 - Works in the background; stops only with a long tap on the **Stop** button.
 
 ### ⚖️ BMI Calculator
-- Calculates BMI from user input (height, weight).  
-- Displays healthy ranges and categories.  
+
+- Calculates BMI from user input (height, weight).
+- Displays healthy ranges and categories.
 - Sends periodic reminders to encourage progress tracking.
 
 ### 💧 Water Intake Tracking
-- Sends reminders to drink water when intake is low.  
-- Sends congratulatory notifications when goals are met.  
+
+- Sends reminders to drink water when intake is low.
+- Sends congratulatory notifications when goals are met.
 - Encourages consistency through positive reinforcement.
 
 ### 😴 Sleep Monitoring
-- Records sleep and wake times.  
+
+- Records sleep and wake times.
 - Focuses on duration and consistency (no external device needed).
 
 ### 👤 User Profile
+
 - Users can edit personal data like height, weight, and age.
 
 ### 🔐 Google Authentication
+
 - Easy login and registration via **Google Auth** (no password hassle).
 
 ### 📊 Intuitive Dashboard
-- Displays step count, calories burned, and water intake.  
+
+- Displays step count, calories burned, and water intake.
 - Colorful circular progress bars with numerical indicators.
 
 ---
 
 ## 🎯 Target Audience
 
-- **Students & Young Adults:** Balancing study and work with minimal effort.  
-- **Busy Professionals:** Efficient, non-intrusive fitness tracking.  
+- **Students & Young Adults:** Balancing study and work with minimal effort.
+- **Busy Professionals:** Efficient, non-intrusive fitness tracking.
 - **Fitness Beginners:** Structured, visual habit-building tools.
 
 ---
@@ -66,30 +74,36 @@ The app’s **user-friendly interface** ensures an engaging experience for every
 ## 🧩 Technical Implementation
 
 ### 🛠️ Development Environment
-- **IDE:** Android Studio  
-- **Language:** Java  
-- **UI Design:** XML  
+
+- **IDE:** Android Studio
+- **Language:** Java
+- **UI Design:** XML
 
 ### 🎨 User Interface
-- Simple, visually comfortable layout.  
-- Uses `LinearLayout`, `ConstraintLayout`, `FrameLayout`, and `ScrollView`.  
+
+- Simple, visually comfortable layout.
+- Uses `LinearLayout`, `ConstraintLayout`, `FrameLayout`, and `ScrollView`.
 - Light theme with soft, eye-friendly colors.
 
 ### ☁️ Remote Connection
-- **Firebase Realtime Database** for user data synchronization.
-<img width="396" height="491" alt="image" src="https://github.com/user-attachments/assets/6b67c6e4-1cd6-4461-91e5-8f03c4b4340c" />
 
-- **Google Auth** handled via Firebase Authentication.  
+- **Firebase Realtime Database** for user data synchronization.
+  <img width="396" height="491" alt="image" src="https://github.com/user-attachments/assets/6b67c6e4-1cd6-4461-91e5-8f03c4b4340c" />
+
+- **Google Auth** handled via Firebase Authentication.
 - JSON-based storage for easy integration and real-time updates.
 
 ### ⚙️ Android SDK
-- **SensorManager:** For step counting using accelerometer.  
+
+- **SensorManager:** For step counting using accelerometer.
 - **NotificationBuilder:** For user notifications and reminders.
 
 ### 💾 Local Connection
+
 - **SharedPreferences:** For storing data locally.
 
 ### 🧵 Threading Implementation
+
 - Firebase manages background threading for data sync and real-time updates automatically.
 
 ---
@@ -97,31 +111,33 @@ The app’s **user-friendly interface** ensures an engaging experience for every
 ## 💰 Business Model
 
 ### Free Version (with Ads)
-- Full access to all core features (steps, BMI, water, sleep).  
+
+- Full access to all core features (steps, BMI, water, sleep).
 - Supported by non-intrusive ads that don’t interrupt core interactions.
 
 ### Premium Version (One-time Purchase)
-- **Ad-free** experience.  
+
+- **Ad-free** experience.
 - Same functionality as free version + upcoming features:
-  - AI-based smart goal suggestions  
-  - Social fitness challenges  
-  - Advanced sleep and stress monitoring  
-  - Smartwatch integration  
+  - AI-based smart goal suggestions
+  - Social fitness challenges
+  - Advanced sleep and stress monitoring
+  - Smartwatch integration
 
 ---
 
 ## ⚠️ Limitations
 
-- Step count graph (daily/weekly/monthly) not yet implemented.  
-- Water intake notifications not fully completed (user input timer pending).  
+- Step count graph (daily/weekly/monthly) not yet implemented.
+- Water intake notifications not fully completed (user input timer pending).
 
 ---
 
 ## 🚀 Future Work
 
-- Fix existing bugs and limitations.  
-- Add AI-driven goal recommendations.  
-- Implement smartwatch pairing.  
+- Fix existing bugs and limitations.
+- Add AI-driven goal recommendations.
+- Implement smartwatch pairing.
 - Improve analytics and visualization.
 
 ---
@@ -153,21 +169,22 @@ The app’s **user-friendly interface** ensures an engaging experience for every
   <img width="200"  alt="image" src="https://github.com/user-attachments/assets/1b888dab-40c8-4cb4-b2ba-8f4c6dc481c3" />
 </div>
 
-
-
-
 ---
 
 ## 🏁 Conclusion
 
 The **Fitness Tracker App** provides an accessible and effective way to monitor health in modern life.  
 Despite minor limitations, it offers strong functionality through:
-- Real-time tracking  
-- Firebase integration  
-- Clean UI design  
+
+- Real-time tracking
+- Firebase integration
+- Clean UI design
 
 The freemium model ensures sustainability while allowing everyone access to essential health tools.  
 Future enhancements will expand functionality — proving that **practical health tech can be impactful even with simple design and limited resources**.
 
 ---
 
+## License
+
+This project is licensed under the MIT License. © 2025 Redown Ahmed.
