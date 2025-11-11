@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="colorSecondary">#03A9F4</color>
+    <color name="colorOnSecondary">#FFFFFF</color>
+    <color name="colorSecondaryContainer">#B3E5FC</color>
+    <color name="colorOnSecondaryContainer">#01579B</color>
+
+    <color name="colorPrimary">#00C889</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorPrimaryContainer">#A5D6A7</color>
+    <color name="colorOnPrimaryContainer">#004D40</color>
+
+    <color name="colorBackground">#FFFFFF</color>
+    <color name="colorOnBackground">#000000</color>
+    <color name="colorSurface">#F5F5F5</color>
+    <color name="colorOnSurface">#212121</color>
+
+    <color name="textColorPrimary">#686868</color>
+    <color name="teal_700">#018786</color>
+</resources>

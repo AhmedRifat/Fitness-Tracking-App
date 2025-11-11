@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "268044633804",
+    "project_id": "fitness-app-16d8b",
+    "storage_bucket": "fitness-app-16d8b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:268044633804:android:42e51066f9a5df5a6ca469",
+        "android_client_info": {
+          "package_name": "com.example.fitness_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "268044633804-599jp3dc8au3ikimbd74cp4vs3jpttk7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.fitness_app",
+            "certificate_hash": "126d74461706a7fd183103d76da99267d57118a3"
+          }
+        },
+        {
+          "client_id": "268044633804-flpq65bl6rtpidetvi5mqt0bdbnhjs56.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7v1aX91bwoL4zOZstu1NFyiJOuCCJgKQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "268044633804-flpq65bl6rtpidetvi5mqt0bdbnhjs56.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

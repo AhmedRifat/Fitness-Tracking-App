@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".GoogleAuthenticationActivity">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:fitsSystemWindows="true"
+        android:filterTouchesWhenObscured="true">
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/mmm"
+            android:layout_gravity="center"
+            android:layout_marginTop="150dp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Track Fit. Stay Strong."
+            android:textSize="15sp"
+            android:gravity="center"
+            android:textStyle="bold|italic"
+            android:textColor="@color/textColorPrimary"/>
+
+        <TextView
+            android:drawableLeft="@drawable/information"
+            android:drawablePadding="8dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="You must log in with Google to experience the app."
+            android:textSize="10sp"
+            android:gravity="center_vertical"
+            android:layout_gravity="center_horizontal"
+            android:textStyle="bold|italic"
+            android:textColor="@color/textColorPrimary"
+            android:layout_marginTop="150dp"
+            android:layout_marginBottom="20dp"/>
+        <Button
+            android:id="@+id/btnAuth"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:drawableLeft="@drawable/google_icon"
+            android:drawablePadding="8dp"
+            android:text="Log In with Google"
+            android:textColor="@color/textColorPrimary"
+            android:layout_marginTop="0dp"
+            android:backgroundTint="#E6E6E6"
+            android:elevation="6dp"/>
+
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
